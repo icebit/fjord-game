@@ -1,0 +1,171 @@
+body {
+    background-color: #141314;
+    text-align: center;
+    font-family: 'Play', sans-serif;
+}
+
+.normal-text {
+    font-family: 'Play', sans-serif;
+    color: white;
+    padding: 10px;
+}
+
+canvas {
+    margin: 0;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    cursor: none;
+}
+
+img {
+    user-drag: none;
+    user-select: none;
+    -moz-user-select: none;
+    -webkit-user-drag: none;
+    -webkit-user-select: none;
+    -ms-user-select: none;
+}
+
+.solid {
+    border: 1px solid #2e2e2e;
+}
+
+.red {
+    color: #ff2222;
+    text-shadow: 0 0 6px #ff2222;
+    font-size: 4em;
+    margin: 0;
+    padding: 10px;
+}
+
+#title,
+.title {
+    color: #2199ff;
+    text-shadow: 0 0 6px #2199ff;
+    font-size: 4em;
+    margin: 0;
+    padding: 10px;
+}
+
+.column {
+    float: left;
+    width: 33.33%;
+    padding: 5px;
+}
+
+
+/* Clear floats after image containers */
+
+.row::after {
+    content: "";
+    clear: both;
+    display: table;
+}
+
+#about {
+    color: #2199ff;
+    text-decoration: none;
+}
+
+#description {
+    font-family: 'Play', sans-serif;
+    color: #2199ff;
+    padding: 10px;
+}
+
+#screenshot-choice-name,
+#player-choice-name {
+    font-family: 'Play', sans-serif;
+    color: #2199ff;
+    padding: 10px;
+}
+
+#locked {
+    font-family: 'Play', sans-serif;
+    color: white;
+    padding: 10px;
+}
+
+#uploadSuccess {
+    font-family: 'Play', sans-serif;
+    color: white;
+    padding: 10px;
+}
+
+.disabled {
+    opacity: 0.3;
+}
+
+#form-container {}
+
+select,
+input {
+    font-family: 'Play', sans-serif;
+    max-width: 500px;
+    width: 100%;
+    height: auto;
+    display: block;
+    align-content: "center";
+    font-size: 2em;
+    background-color: #212122;
+    border-color: #2199ff;
+    color: #2199ff;
+}
+
+#m-separator {
+    height: 10px;
+}
+
+.submit {
+    margin: 0 auto;
+    background-color: #2199ff;
+    border: 0;
+    font-size: 2em;
+    font-family: 'Play', sans-serif;
+    max-width: 500px;
+    width: 100%;
+    height: auto;
+    display: block;
+    color: #141313;
+}
+
+.image-selection {
+    width: 50%;
+}
+
+.name-selection {
+    margin: 0 auto;
+}
+
+#notify-box {
+    margin: auto;
+    font-size: 1.5em;
+    font-family: 'Play', sans-serif;
+    height: 0px;
+    max-width: 500px;
+    width: 100%;
+    text-overflow: clip;
+    word-wrap: break-word;
+    overflow: hidden;
+}
+
+::-webkit-input-placeholder {
+    color: #444444;
+}
+
+:-moz-placeholder {
+    /* Firefox 18- */
+    color: #444444;
+}
+
+::-moz-placeholder {
+    /* Firefox 19+ */
+    color: #444444;
+}
+
+:-ms-input-placeholder {
+    color: #444444;
+}

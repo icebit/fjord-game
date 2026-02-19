@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Do you know Fjord?</title>
+    <link rel="stylesheet" type="text/css" href="css/main.css">
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+    <link href='https://fonts.googleapis.com/css?family=Play' rel='stylesheet' type='text/css'>
+</head>
+
+<body>
+    <div id="content">
+        <div id="start" style="display:block;">
+            <h1 id="title">Do you know Fjord?</h1>
+            <h3 id="description">Choose your character:</h3>
+
+            <img src="/characters/Dirt.png" data-name="Dirt" class="player-choice">
+            <img src="/characters/DOG.png" data-name="DOG" class="player-choice">
+            <img src="/characters/DoggieGolbatFan.png" data-name="Doggie Golbat Fan" class="player-choice">
+            <img src="/characters/DoggieGolbatFanFan.png" data-name="Doggie Golbat Fan Fan" class="player-choice">
+            <img src="/characters/Higuy.png" data-name="Higuy" class="player-choice">
+            <img src="/characters/LaBordone.png" data-name="LaBordone" class="player-choice">
+            <img src="/characters/LarcenyCharge.png" data-name="Larceny Charge" class="player-choice">
+            <img src="/characters/Menns.png" data-name="Menns" class="player-choice">
+            <img src="/characters/Pondylus.png" data-name="Pondylus" class="player-choice">
+            <img src="/characters/Yeti.png" data-name="Yeti" class="player-choice">
+            <img src="/characters/Brobama.png" data-name="Brobama" class="player-choice">
+            <img src="/characters/Skopje.png" data-name="Skopje" class="player-choice">
+            <img src="/characters/SocietysHangnail.png" data-name="Society's Hangnail" class="player-choice">
+            <img src="/characters/DeletedUser.png" data-name="deleted user" class="player-choice">
+            <img src="/characters/Indianmaster.png" data-name="indianmaster369" class="player-choice">
+
+            <div id="form-containter" align="center">
+                <img id="main-image">
+
+                <h1 id="player-choice-name"></h1>
+                <h1 id="locked" style="display:none;">Locked in</h1>
+                <form id="form">
+                    <div id="m-separator"></div>
+                    <button id="j" class="submit" style="display:none;">Join</button>
+                    <button id="st" class="submit" style="display:none;">Everybody's in</button>
+                    <div id="m-separator"></div>
+                </form>
+                <div id="head-separator"></div>
+            </div>
+            <div id="notify-box">
+            </div>
+        </div>
+
+        <div id="screenshots" style="display:none;">
+            <h1 class="red">Submit a screenshot</h1>
+            <h3 id="description">Who said this?</h3>
+
+            <img src="/characters/Dirt.png" data-name="Dirt" class="screenshot-choice">
+            <img src="/characters/DOG.png" data-name="DOG" class="screenshot-choice">
+            <img src="/characters/DoggieGolbatFan.png" data-name="Doggie Golbat Fan" class="screenshot-choice">
+            <img src="/characters/DoggieGolbatFanFan.png" data-name="Doggie Golbat Fan Fan" class="screenshot-choice">
+            <img src="/characters/Higuy.png" data-name="Higuy" class="screenshot-choice">
+            <img src="/characters/LaBordone.png" data-name="LaBordone" class="screenshot-choice">
+            <img src="/characters/LarcenyCharge.png" data-name="Larceny Charge" class="screenshot-choice">
+            <img src="/characters/Menns.png" data-name="Menns" class="screenshot-choice">
+            <img src="/characters/Pondylus.png" data-name="Pondylus" class="screenshot-choice">
+            <img src="/characters/Yeti.png" data-name="Yeti" class="screenshot-choice">
+            <img src="/characters/Brobama.png" data-name="Brobama" class="screenshot-choice">
+            <img src="/characters/Skopje.png" data-name="Skopje" class="screenshot-choice">
+            <img src="/characters/SocietysHangnail.png" data-name="Society's Hangnail" class="screenshot-choice">
+            <img src="/characters/DeletedUser.png" data-name="deleted user" class="screenshot-choice">
+            <img src="/characters/Indianmaster.png" data-name="indianmaster369" class="screenshot-choice">
+
+            <h1 id="screenshot-choice-name"></h1>
+
+            <div id="choose-image">
+                <div align=center>
+                    <form id="new_document_attachment">
+                        <input type="file" id="imageInput" />
+                    </form>
+                    <button id="uploadImageButton" class="submit">Upload File</button>
+                </div>
+                <h1 class="normal-text" id="uploadSuccess" style="display:none;">Uploaded! Waiting for everyone to upload...</h1>
+                <img id="uploadedImage">
+            </div>
+        </div>
+
+        <div id="match" style="display:none;">
+            <h1 id="title">Who said what?</h1>
+            <div id="uploadedImages" style="display:block;"></div>
+            <button id="submitNames" class="submit">Submit</button>
+
+            <h1 class="normal-text" id="submitSuccess" style="display:none;">Submitted! Waiting for everyone to submit...</h1>
+        </div>
+
+        <div id="leaderboard" style="display:none;">
+            <h1 class="title" id="round-score">You got _ right this round</h1>
+            <h1 id="description">Revelations</h1>
+            <hr class="solid">
+            <div id="revelations"></div>
+            <h1 id="description">Leaderboard</h1>
+            <div class="normal-text" id="scoreboard"></div>
+            <button id="nextRound" class="submit">Next</button>
+            <h1 class="normal-text" id="nextSuccess" style="display:none;">Waiting for others to continue...</h1>
+        </div>
+
+        <div id="gameOver" style="display:none;">
+            <h1 class="title" id="winner">_ won!</h1>
+
+            <h1 id="description">Revelations</h1>
+            <hr class="solid">
+            <div id="finalRevelations"></div>
+
+            <h1 id="description">Leaderboard</h1>
+            <div class="normal-text" id="finalScoreboard"></div>
+            <button id="mainMenu" class="submit">Main menu</button>
+        </div>
+    </div>
+</body>
+<script src="/socket.io/socket.io.js"></script>
+<script src="js/client.min.js"></script>
+<script src="js/join.js"></script>
+
+</html>
